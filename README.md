@@ -25,7 +25,7 @@ Por tamaño, los datasets no se suben al repositorio.
 ## Ejecución
 
 - python -m venv .venv
-- .\.venv\Scripts\Activate.ps1
+- .venv/Scripts/Activate
 - pip install -r requirements.txt
 
 ## Ejecutar pipeline completo:
