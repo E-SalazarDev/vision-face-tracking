@@ -1,0 +1,13 @@
+opencv-python
+numpy
+matplotlib
+pillow
+tqdm
+jupyter
+ipykernel
+scikit-learn
+pandas
+ultralytics
+supervision
+deepface
+tf-keras

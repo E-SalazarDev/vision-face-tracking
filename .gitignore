@@ -216,3 +216,51 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project datasets
+datasets/faces/raw/*
+datasets/videos/raw/*
+datasets/videos/processed/*
+datasets/faces/processed/*
+
+# Keep folders
+!datasets/faces/raw/.gitkeep
+!datasets/videos/raw/.gitkeep
+!datasets/videos/processed/.gitkeep
+!datasets/faces/processed/.gitkeep
+
+# Generated outputs
+outputs/faces/*
+outputs/embeddings/*
+outputs/figures/*
+outputs/tracking/*
+
+# Keep output folders
+!outputs/faces/.gitkeep
+!outputs/embeddings/.gitkeep
+!outputs/figures/.gitkeep
+!outputs/tracking/.gitkeep
+
+# Model weights
+*.pt
+*.h5
+*.onnx
+*.weights
+*.pb
+
+# Videos and large media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+
+# DeepFace / TensorFlow local cache
+.deepface/
+.keras/
+
+datasets/faces/sample/*
+!datasets/faces/sample/.gitkeep
